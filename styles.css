@@ -91,3 +91,21 @@
 #personalList .packing-category{margin-top:24px}#personalList .packing-category h3{font-size:17px;margin:0 0 10px;color:var(--ink)}#personalList .packing-category:first-child{margin-top:8px}#personalList .packing-conditional{display:block;margin-top:4px;font-size:11px;line-height:1.5;color:var(--muted)}#personalList .packing-bedding-note{padding:12px;border-left:3px solid var(--orange)}#personalList .check-text{overflow-wrap:anywhere}#panel-personal .packing-guidance{margin:16px 0}
 
 .camping-copy .lodging-status{font-size:14px;font-weight:600;line-height:1.5;color:var(--ink);border-left:3px solid var(--orange);padding:8px 12px;margin:20px 0}
+
+/* Sunset Scroll — décor exclusivement dans le bandeau, contenu au premier plan. */
+#accueil{--sunset-progress:.55;isolation:isolate}
+#accueil .sunset-scene{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(161,99,51,.55),rgba(213,152,77,.38) 46%,rgba(28,66,72,.25))}
+#accueil .sunset-night{position:absolute;inset:0;background:linear-gradient(180deg,#101e3b,#29465b 65%,#18383e);opacity:calc(var(--sunset-progress) * .9)}
+#accueil .sunset-sun{position:absolute;left:74%;top:20%;width:clamp(90px,12vw,180px);aspect-ratio:1;border-radius:50%;background:#ffcf80;box-shadow:0 0 70px 20px #f4ad5133;transform:translate(-50%,calc(var(--sunset-progress) * 340px));opacity:calc(1 - var(--sunset-progress) * .7)}
+#accueil .sunset-ridge{position:absolute;inset:43% -1px 0;background:linear-gradient(150deg,#244c4b,#152f3b);clip-path:polygon(0 40%,12% 20%,23% 36%,38% 5%,53% 34%,66% 15%,78% 29%,89% 3%,100% 23%,100% 100%,0 100%)}
+#accueil .sunset-lake{position:absolute;inset:74% 0 0;background:linear-gradient(180deg,rgba(71,128,139,.65),rgba(20,52,66,.85));border-top:1px solid #e8bc7833}
+#accueil .sunset-scene::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,30,29,.82),rgba(9,30,29,.5) 52%,transparent 85%)}
+#accueil .hero-orb{pointer-events:none;z-index:1;opacity:.35}
+#accueil .hero-content{color:#fffdf6;text-shadow:0 2px 18px #102a2a66}
+#accueil .hero-copy{color:#fffdf6}
+#accueil .eyebrow,#accueil h1 em{color:#f3e5a5}
+#accueil .button{min-height:44px;text-shadow:none}
+#accueil .button-primary{background:#a44832;color:#fff}
+#accueil .button-ghost{background:#153a35;color:#fff;border-color:#fff9}
+#accueil .button:focus-visible{outline:3px solid #ffda92;outline-offset:4px}
+@media(max-width:900px),(pointer:coarse),(prefers-reduced-motion:reduce){#accueil{--sunset-progress:.55}#accueil .sunset-sun{transform:translate(-50%,120px);opacity:.7}}
