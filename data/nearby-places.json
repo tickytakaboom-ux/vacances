@@ -5,12 +5,12 @@
     "longitude": 6.4768568,
     "radiusKm": 4
   },
-  "checkedAt": "2027-01-01T08:27:46.465Z",
+  "checkedAt": "2027-01-02T14:35:43.402Z",
   "groups": {
     "restaurants": {
       "status": "fresh",
-      "fetchedAt": "2027-01-01T08:27:46.465Z",
-      "nextAttemptAt": "2027-01-02T08:27:46.465Z",
+      "fetchedAt": "2027-01-02T14:35:43.402Z",
+      "nextAttemptAt": "2027-01-03T14:35:43.402Z",
       "places": [
         {
           "id": "node/1893360150",
@@ -196,8 +196,8 @@
     },
     "courses": {
       "status": "fresh",
-      "fetchedAt": "2027-01-01T08:27:46.465Z",
-      "nextAttemptAt": "2027-01-02T08:27:46.465Z",
+      "fetchedAt": "2027-01-02T14:35:43.402Z",
+      "nextAttemptAt": "2027-01-03T14:35:43.402Z",
       "places": [
         {
           "id": "way/66295249",
@@ -266,8 +266,8 @@
     },
     "sorties": {
       "status": "fresh",
-      "fetchedAt": "2027-01-01T08:27:46.465Z",
-      "nextAttemptAt": "2027-01-02T08:27:46.465Z",
+      "fetchedAt": "2027-01-02T14:35:43.402Z",
+      "nextAttemptAt": "2027-01-03T14:35:43.402Z",
       "places": [
         {
           "id": "node/5028495557",
